@@ -3,44 +3,53 @@ products:
   image: /green.webp
   image2: /green-2.webp
   description: 'Length: ~32 cm / 12.6 inches'
+  price: 169
 - name: Baltic Amber & Red Charm
   image: /red.webp
   image2: /red-2.webp
   description: 'Length: ~32 cm / 12.6 inches'
+  price: 169
 - name: Cherry Amber
   image: /cherry.webp
   image2: /cherry-2.webp
   description: 'Length: ~32 cm / 12.6 inches'
+  price: 169
 - name: Amber Chips
   image: /chips.webp
   image2: /chips-2.webp
   description: 'Length: ~32 cm / 12.6 inches'
+  price: 169
 - name: Natural Baltic Amber
   image: /natural.webp
   image2: /natural-2.webp
   description: 'Length: ~32 cm / 12.6 inches · Matte finish.'
+  price: 169
 - name: Amber & Blue Tiger Eye
   image: /blue.webp
   image2: /blue-2.webp
   description: 'Length: ~32 cm / 12.6 inches'
+  price: 169
 - name: Classic Baltic Amber
   image: /classic.webp
   image2: /classic-2.webp
   description: 'Length: ~32 cm / 12.6 inches'
+  price: 169
 - name: Baltic Amber Mix
   image: /mix.webp
   image2: /mix-32-2.webp
   description: Available in 32 cm / 12.6 in & 38 cm / 15 in
-  price: 179
+  price: 169–179
   sale_price: null
 - name: Amber & Rose Quartz
   image: /rose.webp
   image2: /rose-2.webp
   description: 'Length: ~32 cm / 12.6 inches'
+  price: 169
 - name: Amber, Amazonite & Azurite
   image: /amazonite.webp
   image2: /amazonite-2.webp
   description: 'Length: ~32 cm / 12.6 inches'
+  price: 169
 - name: Baltic Amber & Gemstone
   image: /gemstone.webp
   image2: /gemstone-2.webp
@@ -99,11 +108,14 @@ products:
   image: /amethyst-32.webp
   image2: /amethyst-32-2.webp
   description: 'Length: ~32 cm / 12.6 inches'
+  price: 169
 - name: Baltic Amber Bracelet – Olive Multicolor
   image: /bracelet-olive.webp
   image2: /bracelet-olive-2.webp
   description: 'Length: ~14 cm / 5.5 inches'
+  price: 75
 - name: Baltic Amber Bracelet – Baroque Multicolor
   image: /bracelet-baroque.webp
   image2: /bracelet-baroque-2.webp
   description: 'Length: ~14 cm / 5.5 inches'
+  price: 75
