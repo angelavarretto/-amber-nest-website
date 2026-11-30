@@ -31,6 +31,8 @@ products:
   image: /mix.webp
   image2: /mix-32-2.webp
   description: Available in 32 cm / 12.6 in & 38 cm / 15 in
+  price: 179
+  sale_price: null
 - name: Amber & Rose Quartz
   image: /rose.webp
   image2: /rose-2.webp
@@ -43,38 +45,56 @@ products:
   image: /gemstone.webp
   image2: /gemstone-2.webp
   description: 'Length: ~38 cm / 15 inches'
+  price: 179
+  sale_price: null
 - name: Baltic Amber & Green Tiger Eye
   image: /green-tiger-eye.webp
   image2: /green-tiger-eye-2.webp
   description: 'Length: ~38 cm / 15 inches'
+  price: 179
+  sale_price: null
 - name: Baltic Amber & Magenta Tiger Eye
   image: /magenta-tiger-eye.webp
   image2: /magenta-tiger-eye-2.webp
   description: 'Length: ~38 cm / 15 inches'
+  price: 179
+  sale_price: null
 - name: Baltic Amber & Pink Agate
   image: /pink-agate.webp
   image2: /pink-agate-2.webp
   description: 'Length: ~38 cm / 15 inches'
+  price: 179
+  sale_price: null
 - name: Baltic Amber & Purple Agate
   image: /purple-agate.webp
   image2: /purple-agate-2.webp
   description: 'Length: ~38 cm / 15 inches'
+  price: 179
+  sale_price: null
 - name: Baltic Amber, Amethyst & Rose Quartz
   image: /amethyst-rose-quartz.webp
   image2: /amethyst-rose-quartz-2.webp
   description: 'Length: ~38 cm / 15 inches'
+  price: 179
+  sale_price: null
 - name: Baltic Amber Cognac
   image: /cognac.webp
   image2: /cognac-2.webp
   description: 'Length: ~45 cm / 17.7 inches'
+  price: 189
+  sale_price: null
 - name: Baltic Amber Dark Cognac
   image: /dark-cognac.webp
   image2: /dark-cognac-2.webp
   description: 'Length: ~45 cm / 17.7 inches'
+  price: 189
+  sale_price: null
 - name: Baltic Amber Multicolor
   image: /multicolor-45.webp
   image2: /multicolor-45-2.webp
   description: 'Length: ~45 cm / 17.7 inches'
+  price: 189
+  sale_price: null
 - name: Baltic Amber & Amethyst
   image: /amethyst-32.webp
   image2: /amethyst-32-2.webp
